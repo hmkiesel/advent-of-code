@@ -1,6 +1,6 @@
 // https://adventofcode.com/2026/day/2
 
-import input from './day2input.js';
+import input from './day2input';
 
 const chars = {
     r: 0,
