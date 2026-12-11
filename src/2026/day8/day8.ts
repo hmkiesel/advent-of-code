@@ -36,15 +36,3 @@ for (let pos = passwordStart; pos < passwordStart + passwordLength; pos++) {
     password += seed[Number(digitIndex)-1];
 }
 console.log(password);
-/*while (passwordStream.length < passwordStart + passwordLength) {
-    const substring = seed.slice(n-1, n-1+n);
-    for (let i = substring.length-1; i >= 0; i--) {
-        passwordStream = passwordStream + substring[i];
-    }
-    //console.log(passwordStream);
-    seed = passwordStream;
-    n++;
-}*/
-
-//const password = passwordStream.slice(passwordStart - 1n, passwordStart - 1n + passwordLength);
-//console.log(password);
